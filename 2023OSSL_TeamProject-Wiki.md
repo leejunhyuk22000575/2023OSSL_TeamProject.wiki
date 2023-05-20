@@ -8,22 +8,27 @@
 ### 도서 반납 시스템
 도서 반납 역시 쉽게 이루어집니다. 도서 목록에서 반납하고자 하는 책의 고유번호를 입력하면, 그 책은 다시 대여 가능 상태로 변경됩니다. 만약 이미 반납된 책을 선택하면 시스템은 이를 알려주고, 다시 고유번호를 입력하도록 안내합니다.
 
-###도서 추가, 삭제, 수정 기능
+### 도서 추가, 삭제, 수정 기능
 도서관의 도서 목록은 실시간으로 업데이트됩니다. 새로운 책을 추가하거나, 더 이상 필요 없는 책을 삭제하거나, 기존의 책 정보를 수정하고자 하는 경우 이 기능을 사용하면 됩니다.
 
-###도서 조회 시스템
+### 도서 조회 시스템
 도서 조회는 다양한 방법으로 가능합니다. 전체 도서 목록을 확인하거나, 특정 장르의 책을 찾거나, 원하는 키워드를 포함하는 책을 찾는 등의 방법을 제공합니다.
 
-##각 담당자
+##각 함수 담당자
 **이준환**
- - Wiki 관리
- - CRUD 및 파일 기능 구현
- - Collaborator
+ - 도서관 책 정보 수정
+ - 책 삭제
+ - 책 대여
+ - 책 반납
  
 **이준혁**
- - Repo owner
- - 부가 기능 구현
- - 전반적인 코드 관리
+ - 책 추가
+ - 도서관 책 조회
+ - 원하는 책 신청
+ - 책 신청 리스트 조회
+ - 장르별 책 조회
+ - 파일저장
+
 ## 함수 설명
 
 #### selectMenu
@@ -75,5 +80,37 @@
 이 함수는 "applyBookList.txt" 파일에서 신청한 책 리스트를 불러오는 역할을 합니다. 파일에서 읽어오는 정보는 각 책의 고유코드, 이름, 그리고 장르입니다. 파일의 끝이나 최대 100권의 책을 불러올 때까지 반복해서 정보를 읽어옵니다. 파일에서 모든 책 정보를 읽어온 후에는 파일을 닫습니다. 이 함수는 성공적으로 불러온 책의 개수를 반환합니다. 만약 불러올 책이 없거나 에러가 발생한 경우에는 0을 반환합니다.
 
 ## 완성된 결과 이미지
-<img width="1440" alt="스크린샷 2023-05-20 오후 9 25 04" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/fd32969b-cca0-4fab-8118-d4b9175d3b87">
+
+### 책 추가
+<img width="643" alt="스크린샷 2023-05-20 오후 9 34 03" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/48bc9d6e-27b0-4989-9479-0d56c84108ec">
+
+### 도서관 책 조회
+<img width="643" alt="스크린샷 2023-05-20 오후 9 42 15" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/2b94bba8-94bb-4129-9859-9edfbba6aef4">
+
+### 도서관 책 정보 수정
+<img width="794" alt="스크린샷 2023-05-20 오후 9 43 32" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/765d05b1-13a5-4b7d-98bf-39769344b8ac">
+
+### 책 삭제
+<img width="794" alt="스크린샷 2023-05-20 오후 9 44 12" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/93f9ec59-33f0-4b77-93f1-bcef8f754e79">
+
+### 책 대여
+<img width="794" alt="스크린샷 2023-05-20 오후 9 45 12" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/32fcc3b3-9173-4744-8410-fb462543cfe1">
+
+### 책 반납
+<img width="794" alt="스크린샷 2023-05-20 오후 9 46 01" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/b27bd904-802b-4f47-bde7-f8d1232ffaae">
+
+### 원하는 책 신청
+<img width="794" alt="스크린샷 2023-05-20 오후 9 47 20" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/cce240cd-b450-428e-9a1e-6b133a59c57e">
+
+### 책 신청 리스트 조회
+<img width="794" alt="스크린샷 2023-05-20 오후 9 48 24" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/539a8431-c962-4854-9c04-7aadcbc358e3">
+
+### 책 검색
+<img width="794" alt="스크린샷 2023-05-20 오후 9 49 45" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/6610e1f4-1a5a-4477-aa0d-3be877d96251">
+
+### 장르별 책 조회
+<img width="794" alt="스크린샷 2023-05-20 오후 9 50 28" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/d7abdbe0-441e-47de-b99a-b90c7a3f4a59">
+
+### 파일저장
+<img width="794" alt="스크린샷 2023-05-20 오후 9 51 04" src="https://github.com/leejunhyuk22000575/2023OSSL_TeamProject/assets/126431961/37228eb9-8bdb-47d5-92a5-b5c9f0d1cad4">
 
